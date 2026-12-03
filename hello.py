@@ -1,2 +1,2 @@
-name = "verifacts"
-print ("hello", name)
+print("Hello Jagannath")
+print("Learning Git")
